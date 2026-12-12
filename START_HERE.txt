@@ -1,0 +1,26 @@
+AHREFS CSV ANALYZER — 5-MINUTE START (WINDOWS)
+
+1) Install Node.js LTS + VS Code.
+2) Extract the ZIP. Open folder in VS Code.
+3) Terminal > New Terminal (PowerShell):
+
+   npm install
+   npm run test:score
+   Copy-Item .env.example .env.local
+
+4) Create free MongoDB Atlas cluster, DB user and allow YOUR CURRENT IP.
+5) Edit .env.local and put your own MongoDB Atlas URI:
+
+   MONGODB_URI=mongodb+srv://USER:PASSWORD@CLUSTER.mongodb.net/?retryWrites=true&w=majority
+   MONGODB_DB=ahrefs_analyzer
+
+6) Run:
+
+   npm run dev
+
+7) Open http://localhost:3000, click Test MongoDB.
+8) Upload sample-data/ahrefs_keywords_sample.csv and click Analyze.
+9) Read README.md for full guide, Vercel deployment, n8n VPS and module map.
+
+IMPORTANT: Demo only. APIs do not include user login or authorization.
+Do not deploy publicly for real users until authentication and rate limiting are added.
