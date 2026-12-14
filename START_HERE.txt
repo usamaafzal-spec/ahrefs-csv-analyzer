@@ -1,0 +1,19 @@
+AHREFS CSV ANALYZER — START HERE (WINDOWS)
+
+1) Install Node.js LTS + VS Code.
+2) Extract the ZIP. Open the project folder in VS Code.
+3) Terminal > New Terminal (PowerShell):
+
+   npm install
+   npm run test:score
+   Copy-Item .env.example .env.local
+
+4) Open .env.local. Set these values: MONGODB_URI, MONGODB_DB=ahrefs_analyzer, JWT_SECRET (random 32+ characters), N8N_WEBHOOK_URL, and N8N_WEBHOOK_SECRET.
+5) In MongoDB Atlas, create a database user and allow your development IP. Keep credentials private.
+6) Run: npm run dev
+7) Open http://localhost:3000. Register a user, then log in.
+8) The dashboard is protected. Upload sample-data/ahrefs_keywords_sample.csv and click Analyze.
+9) Open Manage 4 Database Tables to Update/Delete Users, Projects, Keywords, and Reports.
+10) Use README.md for Vercel deployment and n8n instructions. Add JWT_SECRET to Vercel Environment Variables before redeploying.
+
+SECURITY: Never commit .env.local. Do not share MongoDB credentials, JWT_SECRET, n8n secrets, or API tokens.
